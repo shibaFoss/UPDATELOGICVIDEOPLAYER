@@ -1,0 +1,15 @@
+.DS_Store
+.gradle
+.idea
+*.iml
+local.properties
+build/
+release/
+captures/*
+.externalNativeBuild
+*.apk
+*.aar
+*.keystore
+/build/
+/app/build/
+

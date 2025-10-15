@@ -1,0 +1,12 @@
+- [x] Modify VideoPlayerFragment.kt to use MediaPlaybackService's ExoPlayer
+- [x] Start the service with startService when playback begins
+- [x] Set media item and control playback via service
+- [x] Update UI based on MediaSession state
+- [x] Stop service when playback ends
+- [x] Test background playback (added logging, fixed manifest, added error handling to prevent crashes)
+- [x] Fix playback state reporting in MediaPlaybackService (STATE_READY should be STATE_PLAYING only if playWhenReady)
+- [x] Update playback position in MediaSession state
+- [x] Make notification actions dynamic (play/pause icon and text based on state)
+- [x] Update notification when playback state changes
+- [x] Ensure foreground service remains active during pause for proper background control
+- [x] Fix notification play/pause button to toggle playback correctly using custom PendingIntents and immediate notification update with correct icon
